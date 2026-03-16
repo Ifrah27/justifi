@@ -4,3 +4,4 @@ commit 3 - 2026-03-14 20:27 - Set up Clerk authentication middleware
 commit 4 - 2026-03-15 06:41 - Create base layout and navigation components
 commit 5 - 2026-03-15 16:55 - Add landing page hero section
 commit 6 - 2026-03-16 03:08 - Implement user registration flow
+commit 7 - 2026-03-16 13:22 - Add LawyerAI RAG pipeline foundation
