@@ -9,3 +9,4 @@ commit 8 - 2026-03-16 23:36 - Create dispute intake form UI
 commit 9 - 2026-03-17 09:50 - Add vector search integration with pgvector
 commit 10 - 2026-03-17 20:04 - Implement AI legal notice generation
 commit 11 - 2026-03-18 06:17 - Add lawyer discovery page with filters
+commit 12 - 2026-03-18 16:31 - Create city-based lawyer search functionality
