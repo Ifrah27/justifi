@@ -15,3 +15,4 @@ commit 14 - 2026-03-19 12:59 - Add case status tracking components
 commit 15 - 2026-03-19 23:12 - Integrate Leegality e-sign workflow
 commit 16 - 2026-03-20 09:26 - Add document upload and management
 commit 17 - 2026-03-20 19:40 - Create admin dashboard foundation
+commit 18 - 2026-03-21 05:54 - Implement user profile management
