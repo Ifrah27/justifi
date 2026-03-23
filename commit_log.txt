@@ -20,3 +20,4 @@ commit 19 - 2026-03-21 16:08 - Add email notification system with Nodemailer
 commit 20 - 2026-03-22 02:21 - Create mediation scheduling interface
 commit 21 - 2026-03-22 12:35 - Add settlement draft generation
 commit 22 - 2026-03-22 22:49 - Implement penalty tracking for non-responsive parties
+commit 23 - 2026-03-23 09:03 - Add Framer Motion animations to landing page
