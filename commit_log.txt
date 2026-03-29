@@ -34,3 +34,4 @@ commit 33 - 2026-03-27 15:21 - Create notification center component
 commit 34 - 2026-03-28 01:34 - Implement search and filtering for disputes
 commit 35 - 2026-03-28 11:48 - Add PDF generation for legal notices
 commit 36 - 2026-03-28 22:02 - Create onboarding flow for new lawyers
+commit 37 - 2026-03-29 08:16 - Implement lawyer verification system
