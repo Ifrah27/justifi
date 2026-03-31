@@ -38,3 +38,4 @@ commit 37 - 2026-03-29 08:16 - Implement lawyer verification system
 commit 38 - 2026-03-29 18:30 - Add Cloudinary integration for document storage
 commit 39 - 2026-03-30 04:43 - Create dispute timeline visualization
 commit 40 - 2026-03-30 14:57 - Implement AI-powered case analysis
+commit 41 - 2026-03-31 01:11 - Add multi-language support with next-intl
